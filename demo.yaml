@@ -1,0 +1,26 @@
+name: "Demo Marketplace"
+description: "Demo marketplace with curated community plugins"
+version: "0.1.0"
+
+modules:
+  - name: "claude-md-management"
+    description: "Tools to maintain and improve CLAUDE.md files - audit quality, capture session learnings, and keep project memory current."
+    version: "1.0.0"
+    repository: "https://github.com/anthropics/claude-plugins-official.git"
+    path: "plugins/claude-md-management"
+    tags:
+      - "claude-md"
+      - "project-memory"
+      - "maintenance"
+      - "documentation"
+
+  - name: "teaching"
+    description: "Teaching workflows: skill mapping, practice plans, and feedback loops with personalized learning roadmaps and retrospectives."
+    version: "1.0.0"
+    repository: "https://github.com/cursor/plugins.git"
+    path: "teaching"
+    tags:
+      - "teaching"
+      - "learning"
+      - "education"
+      - "cursor"
